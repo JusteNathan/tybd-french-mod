@@ -32,8 +32,6 @@ WINDOWS
     Traduction-Francaise.bat status
     Traduction-Francaise.bat install --path "D:\SteamLibrary\steamapps\common\Thank You Bus Driver\ThankYouBusDriver\Content\Paks"
 
-Guide complet (a copier dans un guide Steam) : GUIDE-STEAM.md
-
 REGLES
   - Fermer le jeu avant d'installer ou de desinstaller.
   - Ne pas installer le mod espagnol (ThankYouBusDriver_Spanish_*) en meme temps.
